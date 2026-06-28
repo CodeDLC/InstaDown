@@ -1,0 +1,6 @@
+{
+  "name": "Clipboard Downloader",
+  "description": "Download videos, photos, and music from Instagram, TikTok, YouTube, and other links automatically from your clipboard directly to your gallery.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

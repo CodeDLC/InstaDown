@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Clipboard Downloader</string>
+    <string name="status_idle">Ready to Download</string>
+    <string name="status_checking">Reading clipboard...</string>
+    <string name="status_fetching">Processing download link...</string>
+    <string name="status_downloading">Downloading file...</string>
+    <string name="status_success">Downloaded successfully!</string>
+    <string name="status_error">Download failed</string>
+    
+    <string name="button_download">Paste &amp; Download</string>
+    <string name="button_downloading">Processing...</string>
+    <string name="button_paste">Paste Link</string>
+    <string name="button_open_gallery">Open Gallery</string>
+    
+    <string name="placeholder_enter_url">Or enter url manually here...</string>
+    <string name="error_invalid_url">No valid link found in clipboard</string>
+    <string name="error_unsupported_url">This link is not supported or direct file not found</string>
+    <string name="error_clipboard_empty">Clipboard is empty. Copy a link first!</string>
+    
+    <string name="section_history">Download History</string>
+    <string name="history_empty">No downloads yet. Try pasting a link!</string>
+    <string name="item_video">Video</string>
+    <string name="item_photo">Photo</string>
+    <string name="item_audio">Audio</string>
+    <string name="item_unknown">File</string>
+    
+    <string name="permission_required">Notification Permission is needed to show download progress in notifications.</string>
+    <string name="permission_grant">Grant</string>
+    <string name="picker_title">Select Media to Download</string>
+    <string name="picker_desc">This post contains multiple items. Choose which ones to save:</string>
+    <string name="button_download_all">Download All (%1$d items)</string>
+</resources>

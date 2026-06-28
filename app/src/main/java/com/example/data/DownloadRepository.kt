@@ -1,0 +1,23 @@
+package com.example.data
+
+import kotlinx.coroutines.flow.Flow
+
+class DownloadRepository(private val downloadDao: DownloadDao) {
+    val allDownloads: Flow<List<DownloadItem>> = downloadDao.getAllDownloads()
+
+    suspend fun insertDownload(item: DownloadItem): Long {
+        return downloadDao.insertDownload(item)
+    }
+
+    suspend fun updateDownload(item: DownloadItem) {
+        downloadDao.updateDownload(item)
+    }
+
+    suspend fun deleteDownloadById(id: Int) {
+        downloadDao.deleteDownloadById(id)
+    }
+
+    suspend fun getDownloadById(id: Int): DownloadItem? {
+        return downloadDao.getDownloadById(id)
+    }
+}

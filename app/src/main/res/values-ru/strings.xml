@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Скачивание из буфера</string>
+    <string name="status_idle">Готов к скачиванию</string>
+    <string name="status_checking">Проверка буфера обмена...</string>
+    <string name="status_fetching">Получение ссылки для скачивания...</string>
+    <string name="status_downloading">Скачивание файла...</string>
+    <string name="status_success">Успешно скачано!</string>
+    <string name="status_error">Ошибка скачивания</string>
+    
+    <string name="button_download">Вставить и скачать</string>
+    <string name="button_downloading">Обработка...</string>
+    <string name="button_paste">Вставить ссылку</string>
+    <string name="button_open_gallery">Открыть Галерею</string>
+    
+    <string name="placeholder_enter_url">Или введите ссылку вручную...</string>
+    <string name="error_invalid_url">В буфере обмена нет подходящей ссылки</string>
+    <string name="error_unsupported_url">Эта ссылка не поддерживается или прямой файл не найден</string>
+    <string name="error_clipboard_empty">Буфер обмена пуст. Сначала скопируйте ссылку!</string>
+    
+    <string name="section_history">История скачиваний</string>
+    <string name="history_empty">Пока ничего не скачано. Скопируйте ссылку и нажмите кнопку!</string>
+    <string name="item_video">Видео</string>
+    <string name="item_photo">Фото</string>
+    <string name="item_audio">Аудио</string>
+    <string name="item_unknown">Файл</string>
+    
+    <string name="permission_required">Разрешение на уведомления нужно для отображения прогресса скачивания.</string>
+    <string name="permission_grant">Разрешить</string>
+    <string name="picker_title">Выберите медиафайлы</string>
+    <string name="picker_desc">Этот пост содержит несколько файлов. Выберите, что сохранить:</string>
+    <string name="button_download_all">Скачать всё (%1$d файлов)</string>
+</resources>
